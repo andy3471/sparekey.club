@@ -9,6 +9,7 @@
         "ext-exif": "*",
         "ext-gd": "*",
         "ext-intl": "*",
+        "ext-pcntl": "*",
         "ext-pdo_mysql": "*",
         "ext-redis": "*",
         "ext-zip": "*",
