@@ -13,6 +13,12 @@
                 "..."
             ],
             "deployOutputs": []
+        },
+        "build": {
+            "commands": [
+                "php artisan octane:install --server=frankenphp --no-interaction",
+                "..."
+            ]
         }
     }
 }

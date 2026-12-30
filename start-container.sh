@@ -12,4 +12,8 @@ if [ -n "${NIGHTWATCH_TOKEN:-}" ]; then
     php artisan nightwatch:agent &
 fi
 
-exec docker-php-entrypoint --config /Caddyfile --adapter caddyfile
+exec php artisan octane:start \
+    --server=frankenphp \
+    --host=0.0.0.0 \
+    --port="${PORT:-80}" \
+    --admin-port=2019
